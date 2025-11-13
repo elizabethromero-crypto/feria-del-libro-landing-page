@@ -1,0 +1,386 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #ffffff; 
+    font-family: 'Cinzel', serif; 
+    color: #333; 
+    line-height: 1.6;
+}
+h1, h2, h3, h4 {
+    font-weight: 900; 
+}
+h2 {
+    font-size: 2em;
+    margin-bottom: 40px;
+    text-align: center;
+      position: relative; 
+}
+h2::after {
+    content: ''; 
+    display: block; 
+    width: 60px;
+    height: 4px; 
+    background-color: #ED743C; 
+    border-radius: 2px; 
+    position: absolute;
+    bottom: -15px; 
+    left: 50%; 
+    transform: translateX(-50%); 
+}
+
+.seccion-destacada h2::after,
+.seccion-reconocimientos h2::after {
+    background-color: white; 
+}
+.subtitulo-naranja {
+    color: #ED743C; 
+    font-weight: 700; 
+}
+.cabecera {
+    background-color: #ffffff; 
+    padding: 10px 5%;
+}
+.logo-y-navegacion {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    max-width: 1200px;
+    margin: 0 auto; 
+}
+.logo {
+    display: block; 
+    margin: 0; 
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    background-color: #680000; 
+    border-radius: 50%;
+    margin: 0;
+}
+
+.menu-navegacion a {
+    color: #333;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 700;
+    font-size: 0.95em;
+    text-transform: uppercase;
+    transition: color 0.3s; 
+}
+
+.menu-navegacion a:hover {
+    color: #ED743C; 
+}
+.banner-principal {
+    position: relative;
+    height: 600px; 
+    overflow: hidden;
+    color: white;
+    text-align: center;
+}
+
+.imagen-banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.superposicion-banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    background: rgba(0, 0, 0, 0.4); 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.superposicion-banner h1 {
+    font-size: 3.5em;
+    margin-bottom: 30px;
+}
+
+.acciones-banner {
+    display: flex;
+    gap: 30px;
+}
+.boton-primario {
+    padding: 10px 30px;
+    background-color: #ED743C; 
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.2s; 
+}
+
+.boton-primario:hover {
+    background-color: #680000; 
+    transform: scale(1.05); 
+}
+.seccion-destacada {
+    background-color: #680000; 
+    color: white; 
+    padding: 60px 5%;
+}
+
+.seccion-destacada h2 {
+    color: white; 
+}
+
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tarjeta-actividad {
+    width: 300px;
+    background-color: #841413; 
+    color: white; 
+    border-radius: 5px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.tarjeta-actividad img {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover;
+    background-color: #a33130;
+}
+
+.info-tarjeta {
+    padding: 15px;
+}
+
+.boton-secundario {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #680000; 
+    color: white; 
+    text-decoration: none;
+    font-size: 0.9em;
+    border-radius: 3px;
+    margin-top: 10px;
+    transition: background-color 0.3s, color 0.3s; 
+    border: 1px solid #680000;
+}
+.boton-secundario:hover {
+    background-color: white; 
+    color: #680000; 
+    border: 1px solid white;
+}
+
+.seccion-descarga {
+    background-color: #ED743C; 
+    color: white; 
+    text-align: center;
+    padding: 40px 5%;
+}
+
+.seccion-descarga h3 {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+.boton-descarga {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #680000; 
+    color: white; 
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s, opacity 0.3s; 
+}
+.boton-descarga:hover {
+    background-color: #841413;
+    opacity: 0.9;
+}
+
+.seccion-encuentros {
+    display: flex;
+    align-items: flex-start; 
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 40px 5%; 
+    gap: 40px;
+}
+
+.contenido-texto {
+    flex: 1;
+}
+
+.contenedor-imagen {
+    flex: 1;
+    max-width: 50%;
+}
+
+.contenedor-imagen img {
+    width: 100%;
+    height: 300px; 
+    object-fit: cover;
+    background-color: #555; 
+}
+
+.boton-resaltado {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #841413; 
+    color: white; 
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background-color 0.3s, box-shadow 0.3s; 
+}
+.boton-resaltado:hover {
+    background-color: #680000; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.seccion-reconocimientos {
+    background-color: #841413; 
+    color: white; 
+    padding: 60px 5%;
+}
+
+.seccion-reconocimientos h2 {
+    color: white;
+}
+
+.seccion-reconocimientos .contenedor-tarjetas {
+    display: flex;
+    justify-content: center; 
+    gap: 30px; 
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.tarjeta-autor {
+    width: 250px;
+    background-image: none;
+    background-color: #680000; 
+    padding: 15px;
+    border-radius: 5px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+    text-align: center;
+}
+.tarjeta-autor img {
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover;
+    margin: 0 auto 15px;
+    display: block;
+    border-radius: 0; 
+    border: 3px solid #ED743C;
+}
+.tarjeta-autor p {
+    font-weight: 400; 
+    font-size: 0.9em;
+    color: white; 
+    margin-top: 5px;
+}
+.tarjeta-autor:hover {
+    background-color: #920f0e;}
+
+.pie-de-pagina {
+    background-color: #ff843d; 
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.pie-de-pagina p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+.enlaces-sociales {
+    margin-bottom: 15px;
+}
+.enlaces-sociales a {
+    color: white;
+    font-size: 1.5em; 
+    margin: 0 10px;
+    transition: color 0.3s ease;
+    text-decoration: none; 
+}
+.enlaces-sociales a:hover {
+   
+    color: #b5475f;}
+
+@media (max-width: 768px) {
+ 
+    h1 {
+        font-size: 2.5em !important;
+    }
+    h2 {
+        font-size: 1.8em;
+        margin-bottom: 30px;
+    }
+    .logo-y-navegacion {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+    .logo img {
+        position: relative;
+        left: 0;
+        margin-bottom: 10px;
+    }
+    .menu-navegacion a {
+        display: block;
+        margin: 10px 0;
+        font-size: 1em;
+    }
+    .banner-principal {
+        height: 450px; }
+    .acciones-banner {
+        flex-direction: column; 
+        gap: 15px;
+    }
+    .boton-primario {
+        width: 200px; 
+        text-align: center;
+    }
+    
+    
+    .contenedor-tarjetas {
+        flex-direction: column; 
+        align-items: center;
+    }
+    .tarjeta-actividad, .tarjeta-autor {
+        width: 90%; 
+        max-width: 400px; 
+    }
+    .seccion-encuentros {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .contenido-texto, .contenedor-imagen {
+        max-width: 100%; 
+        text-align: center;
+    }
+    .contenedor-imagen img {
+        height: 250px; 
+    }
+}
